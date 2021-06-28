@@ -18,7 +18,8 @@ This is The Official Liquorland Documentation :)
 ## Good Practices
 * Proper HTML structure - Level AA [Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/) (landmarks: header, nav, main, footer, aside)
 
-## Deployment 
+## Testing & Deployment 
+* RSPec + Jest
 * Heroku
 
 
