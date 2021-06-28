@@ -33,4 +33,4 @@ To DO's
 * Search most stable commit.
 * Back end project
 * Specify requirements
-* Notion task management
+* Notion task management [how notion uses notion?](https://www.notion.so/blog/how-notion-uses-notion)
