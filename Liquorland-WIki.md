@@ -9,11 +9,20 @@ This is The Official Liquorland Documentation :)
 * Axios [documentation](https://axios-http.com/)
 * React Icons - [svg to react](https://react-svgr.com/playground/)
 
+## API's
+* Maps api to choose ?
+
 ## Good Practices
 * Proper HTML structure - Level AA [Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/) (landmarks: header, nav, main, footer, aside)
-* 
+
+## Deployment 
+* Heroku
 
 
-## Gold Version
+## Gold Version :1st_place_medal: 
 * Typesense [documentation](https://typesense.org/docs/0.20.0/api/documents.html#search)
-* Sift 
+* Logrocket
+* GOOGLE ANALYTICS - GTM
+
+To DO's
+* Create a PR template
