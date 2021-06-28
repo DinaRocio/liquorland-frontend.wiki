@@ -33,3 +33,4 @@ To DO's
 * Search most stable commit.
 * Back end project
 * Specify requirements
+* Notion task management
