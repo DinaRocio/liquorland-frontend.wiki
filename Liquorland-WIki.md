@@ -9,6 +9,9 @@ This is The Official Liquorland Documentation :)
 * Axios [documentation](https://axios-http.com/)
 * React Icons - [svg to react](https://react-svgr.com/playground/)
 
+## Approach
+* Mobile 
+
 ## API's
 * Maps api to choose ?
 
@@ -26,3 +29,6 @@ This is The Official Liquorland Documentation :)
 
 To DO's
 * Create a PR template
+* Search most stable commit.
+* Back end project
+* Specify requirements
