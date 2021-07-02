@@ -27,6 +27,7 @@ This is The Official Liquorland Documentation :)
 * Typesense [documentation](https://typesense.org/docs/0.20.0/api/documents.html#search)
 * Logrocket
 * GOOGLE ANALYTICS - GTM
+* [React Spring ](https://react-spring.io/) Transiciones, incluso para omitir React Router
 
 To DO's
 * Create a PR template
